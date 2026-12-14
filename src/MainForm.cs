@@ -1836,6 +1836,13 @@ namespace AutoPad
                 wiz.Controls.Add(b);
             }
             _btnStartMapWizard = CreateActionButton("Start Button Wizard", 16, 114, 175, 32, Theme.AccentBlue);
+            Button btnCheckUpdates = CreateActionButton("Check for Updates", 664, 114, 166, 32, Theme.BgInput);
+            btnCheckUpdates.Click += delegate
+            {
+                _lblWizardStatus.Text = "Checking GitHub Releases for AutoPad updates...";
+                UpdateChecker.CheckInBackground(this, true, delegate(string statusMsg) { _lblWizardStatus.Text = statusMsg; });
+            };
+            wiz.Controls.Add(btnCheckUpdates);
             _btnStartMapWizard.Click += delegate
             {
                 if (_mapWizardRunning)

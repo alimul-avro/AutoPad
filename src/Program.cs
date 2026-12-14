@@ -154,6 +154,8 @@ namespace AutoPad
                     _mainForm.SwitchPage(6); // Open Setup & System on first run if ViGEmBus is missing
                 }
             }
+
+            UpdateChecker.CheckInBackground(_uiMarshaler, false);
         }
 
         private void SetupTrayIcon(AppConfig cfg)
@@ -162,6 +164,7 @@ namespace AutoPad
             var miOpen = new ToolStripMenuItem("Open AutoPad Studio", null, delegate { ShowMainForm(); });
             miOpen.Font = new Font(menu.Font, FontStyle.Bold);
             menu.Items.Add(miOpen);
+            menu.Items.Add(new ToolStripMenuItem("Check for Updates...", null, delegate { UpdateChecker.CheckInBackground(_uiMarshaler, true); }));
             menu.Items.Add(new ToolStripSeparator());
 
             _miClick = new ToolStripMenuItem("Click & Action Rumble", null, delegate
