@@ -1,0 +1,4997 @@
+﻿{
+  "VendorId": "0810",
+  "ProductId": "0001",
+  "AutoDetectGenericGamepads": false,
+  "MaxControllers": 4,
+  "TwinUsbDualPort": true,
+  "HardwareRumbleMax": 255,
+  "RumbleTransport": "both",
+  "RumblePacketMode": 0,
+  "RumbleKeepAliveMs": 100,
+  "StuckRumbleTimeoutSec": 8,
+  "IdleTimeoutMinutes": 0,
+  "AutoSwitchProfiles": true,
+  "AutoCreateGameProfiles": true,
+  "AutoPickDs4ForPsGames": true,
+  "ShowInputOverlay": false,
+  "InputOverlayPosition": "BottomLeft",
+  "PinnedProfileName": "Default",
+  "HidHideEnabled": true,
+  "ShowTrayIcon": true,
+  "StartMinimized": false,
+  "MinimizeToTrayOnMinimize": true,
+  "ShowHudOverlay": true,
+  "HudPosition": "TopRight",
+  "AudioCuesEnabled": true,
+  "FirstRunSetupDone": true,
+  "VerboseRumbleLogging": false,
+  "ScanFolders": [
+    "D:\\Games",
+    "E:\\Games",
+    "F:\\Games"
+  ],
+  "Mapping": {
+    "Y": 0,
+    "B": 1,
+    "A": 2,
+    "X": 3,
+    "LB": 4,
+    "RB": 5,
+    "LT": 6,
+    "RT": 7,
+    "Back": 8,
+    "Start": 9,
+    "L3": 10,
+    "R3": 11
+  },
+  "Profiles": [
+    {
+      "Name": "Default",
+      "MatchProcessNames": [],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": false,
+      "ClickWaveform": "SharpKick",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Back": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Start": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "L3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "R3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 15708,
+      "TotalButtonPresses": 57
+    },
+    {
+      "Name": "Marvel\u0027s Spider-Man 2",
+      "MatchProcessNames": [
+        "Spider-Man2.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 13770,
+      "TotalButtonPresses": 23001
+    },
+    {
+      "Name": "Azimuth",
+      "MatchProcessNames": [
+        "azimuth.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 0,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "GoWR",
+      "MatchProcessNames": [
+        "GoWR.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 0,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "Brothers A Tale of Two Sons",
+      "MatchProcessNames": [
+        "Brothers.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 0,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "GodOfWar",
+      "MatchProcessNames": [
+        "GoW.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 0,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "GTA V Enhanced",
+      "MatchProcessNames": [
+        "GTA5_Enhanced.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 440,
+      "TotalButtonPresses": 118
+    },
+    {
+      "Name": "Mafia: Definitive Edition",
+      "MatchProcessNames": [
+        "mafiadefinitiveedition.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 0,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "Only UP",
+      "MatchProcessNames": [
+        "OnlyUP.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 0,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "Universe Sandbox 2",
+      "MatchProcessNames": [
+        "Universe Sandbox x64.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 0,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "WatchDogs2",
+      "MatchProcessNames": [
+        "WatchDogs2.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "BlinkAndHold",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 0,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "NVIDIA Control Panel",
+      "MatchProcessNames": [
+        "nvcplui.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "Off",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 0,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "007 First Light",
+      "MatchProcessNames": [
+        "007FirstLight.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "Off",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 5539,
+      "TotalButtonPresses": 2090
+    },
+    {
+      "Name": "clash",
+      "MatchProcessNames": [
+        "FlClash.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": true,
+      "ClickWaveform": "Flat",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 140,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 130,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 150,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "Off",
+          "Intensity": 220,
+          "DurationMs": 110,
+          "HoldIntensity": 220
+        },
+        "Back": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "Start": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "L3": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        },
+        "R3": {
+          "Mode": "Off",
+          "Intensity": 240,
+          "DurationMs": 130,
+          "HoldIntensity": 240
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 20,
+      "TotalButtonPresses": 5
+    },
+    {
+      "Name": "ByteOn System Monitor",
+      "MatchProcessNames": [
+        "ByteOn.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": false,
+      "ClickWaveform": "SharpKick",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Back": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Start": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "L3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "R3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 17,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "SteaMidra_GUI",
+      "MatchProcessNames": [
+        "SteaMidra_GUI.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": false,
+      "ClickWaveform": "SharpKick",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Back": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Start": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "L3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "R3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 171,
+      "TotalButtonPresses": 0
+    },
+    {
+      "Name": "Red Dead Redemption 2",
+      "MatchProcessNames": [
+        "RDR2.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": false,
+      "ClickWaveform": "SharpKick",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Back": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Start": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "L3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "R3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 15338,
+      "TotalButtonPresses": 5503
+    },
+    {
+      "Name": "Free Download Manager",
+      "MatchProcessNames": [
+        "fdm.exe"
+      ],
+      "EmulationTarget": "Xbox360",
+      "MasterRumblePercent": 100,
+      "LeftMotorPercent": 100,
+      "RightMotorPercent": 100,
+      "AutoSilenceOnDesktop": false,
+      "GameRumbleEnabled": true,
+      "GameRumbleFloor": 230,
+      "GameRumbleScale": 2,
+      "GameRumbleMirrorBothMotors": true,
+      "ClickRumbleEnabled": false,
+      "ClickWaveform": "SharpKick",
+      "HoldWaveform": "Flat",
+      "PerButtonRumble": {
+        "A": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "B": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "X": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Y": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RB": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "LT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "RT": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "DPAD": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Back": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "Start": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "L3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        },
+        "R3": {
+          "Mode": "Off",
+          "Intensity": 255,
+          "DurationMs": 145,
+          "HoldIntensity": 255
+        }
+      },
+      "FaceButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "ShoulderButtons": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 150
+      },
+      "Triggers": {
+        "Enabled": true,
+        "PressIntensity": 255,
+        "PressDurationMs": 150,
+        "HoldEnabled": true,
+        "HoldIntensity": 255
+      },
+      "Dpad": {
+        "Enabled": true,
+        "Intensity": 220,
+        "DurationMs": 110
+      },
+      "SystemButtons": {
+        "Enabled": true,
+        "Intensity": 240,
+        "DurationMs": 130
+      },
+      "StickActions": {
+        "Enabled": true,
+        "Intensity": 255,
+        "DurationMs": 110,
+        "Threshold": 0.88,
+        "ResetThreshold": 0.65
+      },
+      "AudioRumbleEnabled": true,
+      "AudioThreshold": 0.15,
+      "AudioGain": 4,
+      "AudioBassCutoffHz": 140,
+      "LeftStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "RightStick": {
+        "Deadzone": 0,
+        "AntiDeadzone": 0,
+        "CurveExponent": 1,
+        "Sensitivity": 1,
+        "InvertY": false,
+        "AutoCalibrateCenter": true
+      },
+      "AimDampenerEnabled": false,
+      "AimTrigger": "LT",
+      "AimSensitivityScale": 0.55,
+      "AimCurveBoost": 0.6,
+      "GyroAssistEnabled": false,
+      "GyroAssistScale": 0.35,
+      "GyroAssistInnerZone": 0.3,
+      "Ds4LightbarR": 59,
+      "Ds4LightbarG": 130,
+      "Ds4LightbarB": 246,
+      "Remap": {
+        "A": "A",
+        "B": "B",
+        "X": "X",
+        "Y": "Y",
+        "LB": "LB",
+        "RB": "RB",
+        "LT": "LT",
+        "RT": "RT",
+        "Back": "Back",
+        "Start": "Start",
+        "L3": "L3",
+        "R3": "R3",
+        "SwapSticks": false
+      },
+      "DualActionsEnabled": false,
+      "DualActions": [
+        {
+          "Enabled": false,
+          "SourceButton": "B",
+          "TapOutput": "B",
+          "HoldOutput": "L3",
+          "DoubleTapOutput": "A",
+          "HoldThresholdMs": 350,
+          "DoubleTapWindowMs": 280
+        }
+      ],
+      "TurboEnabled": false,
+      "TurboRateHz": 15,
+      "TurboButtons": [
+        "A"
+      ],
+      "ChordsEnabled": true,
+      "ShiftLayerEnabled": true,
+      "ShiftModifier": "Back",
+      "ShiftBindings": [
+        {
+          "Button": "A",
+          "Action": "MediaPlayPause"
+        },
+        {
+          "Button": "B",
+          "Action": "VolumeMute"
+        },
+        {
+          "Button": "Y",
+          "Action": "Screenshot"
+        },
+        {
+          "Button": "DPAD_RIGHT",
+          "Action": "MediaNext"
+        },
+        {
+          "Button": "DPAD_LEFT",
+          "Action": "MediaPrev"
+        }
+      ],
+      "DesktopMouseEnabled": false,
+      "DesktopAutoOnApps": false,
+      "DesktopMouseSpeed": 14,
+      "SuppressGamepadInDesktopMode": true,
+      "MacrosEnabled": true,
+      "Macros": [
+        {
+          "Name": "Quick 3-Hit Combo",
+          "Enabled": false,
+          "TriggerChord": "LB+RB",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "X",
+              "HoldMs": 50,
+              "DelayAfterMs": 55
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 70,
+              "DelayAfterMs": 40
+            }
+          ]
+        },
+        {
+          "Name": "Instant Reload Cancel",
+          "Enabled": false,
+          "TriggerChord": "L3+R3",
+          "Steps": [
+            {
+              "Button": "X",
+              "HoldMs": 45,
+              "DelayAfterMs": 50
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 35
+            },
+            {
+              "Button": "Y",
+              "HoldMs": 35,
+              "DelayAfterMs": 20
+            }
+          ]
+        }
+      ],
+      "AutoSprintEnabled": false,
+      "AutoSprintThreshold": 0.9,
+      "AutoSprintButton": "L3",
+      "TotalPlaySeconds": 8,
+      "TotalButtonPresses": 0
+    }
+  ]
+}

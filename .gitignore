@@ -1,0 +1,15 @@
+# Compiled binaries (published under GitHub Releases)
+AutoPad.exe
+*.pdb
+*.obj
+
+# Runtime logs & backups
+*.log
+backups/
+
+# OS & IDE
+.vs/
+.idea/
+*.user
+Thumbs.db
+.DS_Store
