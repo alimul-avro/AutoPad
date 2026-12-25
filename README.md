@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <sub>AutoPad Studio dashboard — screenshot of the running Windows app.</sub>
+  <sub><strong>Home · Live View</strong> — screenshot of the running Windows app. The window title in this capture shows the in-app v5.0 dashboard label; the current release is v1.0.1.</sub>
 </p>
 
 ---
@@ -52,7 +52,7 @@ Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/Aut
 
 1. Download the **portable ZIP** and extract it to a folder, or download **`AutoPad.exe`** on its own.
 2. Run `Open-AutoPad-UI.bat` (or `AutoPad.exe --ui`) to open the Studio dashboard.
-3. Open the **Setup** tab first. It checks whether the ViGEmBus and HidHide drivers are ready and flags conflicting input utilities. If a driver is missing, install it from the official [ViGEmBus](https://github.com/nefarius/ViGEmBus) or [HidHide](https://github.com/nefarius/HidHide) project.
+3. On first run, if ViGEmBus is missing, AutoPad opens the **Setup & System** tab automatically. Its **Auto-Install / Repair ViGEmBus** and **Install / Enable HidHide** buttons download and launch the official installers (Windows asks for administrator approval) and confirm when **Drivers: All Ready**. You can also install [ViGEmBus](https://github.com/nefarius/ViGEmBus) or [HidHide](https://github.com/nefarius/HidHide) manually.
 4. If Windows SmartScreen shows a warning, choose **More info → Run anyway** only if you trust the download.
 
 **Requirements:** Windows 10 or Windows 11 (x64) with .NET Framework 4.x (included with Windows). No installer, Visual Studio or extra runtime is needed.
@@ -60,7 +60,7 @@ Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/Aut
 ### What's new in v1.0.1
 
 - Automatic GitHub Releases self-updater (`UpdateChecker.cs`).
-- Update check from the system tray and an update button in the Setup tab.
+- Update check from the system tray and an update button in the **Setup & System** tab.
 - Replaces v1.0.0; updating is recommended for every user.
 
 ---
@@ -74,13 +74,13 @@ AutoPad Studio turns almost any generic DirectInput or HID gamepad into a native
 ### Highlights
 
 - **Generic HID / DirectInput → Xbox 360 bridge.** Translates raw generic gamepads into a standard virtual Xbox 360 controller (`ViGEm` + `ControllerEngine`) so modern XInput PC games work out of the box. Built-in **HidHide** integration hides the raw device from games to eliminate double input and ghost button presses.
-- **Guided setup and conflict checks.** The Setup & System helper and Conflict Scanner check ViGEm/HidHide readiness (`Drivers: All Ready`) and warn about conflicting input utilities.
+- **Guided setup and conflict checks.** The **Setup & System** tab checks ViGEm/HidHide readiness (`Drivers: All Ready`), flags conflicting input utilities, and can download and launch the official ViGEmBus and HidHide installers.
 - **Live visualizer and speed telemetry.** Real-time Xbox 360 preview (`LB/LT`, `RT/RB`, D-Pad, `L3/R3`, `A/B/X/Y`) next to live **Input Speed (Hz)**, **Average Delay (ms)** and **Jitter (ms)** graphs.
 - **Stick tuning, deadzones and recalibration.** Per-stick deadzone, anti-deadzone, response curve exponent, sensitivity scaling, Y-axis inversion and one-click **Recalibrate Sticks** for drifting or off-center thumbsticks.
 - **Vibration, haptics and audio bass rumble.** Left/right motor testing, button vibration and **Audio Bass Rumble** that converts game audio bass into haptic feedback — even on controllers without native XInput rumble support.
 - **Per-game profiles and co-op tools.** Automatic foreground game detection (`GameDetector`) switches profiles on the fly. Includes **Game Boost**, **Swap P1 ↔ P2**, **Desktop Mouse** mode and **Shortcuts / Macros**.
 - **HUD overlay and tray.** Optional live overlay and HUD popup, Win autostart, and minimize-to-tray background mode.
-- **Updates built in.** v1.0.1 checks GitHub Releases for new versions from the Setup tab and the tray.
+- **Updates built in.** v1.0.1 checks GitHub Releases for new versions from the **Setup & System** tab and the tray.
 
 ---
 
