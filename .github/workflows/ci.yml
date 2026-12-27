@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Compile AutoPad.exe
+    runs-on: windows-latest
+    steps:
+      - name: Check out the source
+        uses: actions/checkout@v4
+
+      # AutoPad has no .csproj. Build-AutoPad.bat calls this compiler with
+      # exactly these flags, so CI reproduces the shipped build.
+      - name: Compile with the .NET Framework compiler
+        shell: cmd
+        run: |
+          "C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /target:winexe /platform:x64 /optimize+ /win32icon:autopad.ico /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Web.Extensions.dll /out:AutoPad.exe src\*.cs
+
+      - name: Check that AutoPad.exe was produced
+        shell: cmd
+        run: if not exist AutoPad.exe exit /b 1
