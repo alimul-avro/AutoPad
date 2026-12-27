@@ -20,7 +20,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Check out the source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # AutoPad has no .csproj. Build-AutoPad.bat calls this compiler with
       # exactly these flags, so CI reproduces the shipped build.
