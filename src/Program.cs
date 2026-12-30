@@ -232,7 +232,7 @@ namespace AutoPad
 
             _trayIcon = new NotifyIcon();
             _trayIcon.Icon = _iconWaiting;
-            _trayIcon.Text = "AutoPad Studio v5.0";
+            _trayIcon.Text = "AutoPad Studio v" + UpdateChecker.CurrentVersion;
             _trayIcon.ContextMenuStrip = menu;
             _trayIcon.Visible = cfg.ShowTrayIcon;
             _trayIcon.DoubleClick += delegate { ShowMainForm(); };
@@ -1066,7 +1066,7 @@ namespace AutoPad
                 Native.timeBeginPeriod(1);
 
                 bool openUi = (modeArg == "--ui") || (modeArg != "--silent" && !config.StartMinimized);
-                Logger.Log("INFO", string.Format("AutoPad Studio v5.0 started (PID={0}, Desktop={1}, openUi={2}, Target=VID_{3}&PID_{4}).",
+                Logger.Log("INFO", string.Format("AutoPad Studio v" + UpdateChecker.CurrentVersion + " started (PID={0}, Desktop={1}, openUi={2}, Target=VID_{3}&PID_{4}).",
                     Process.GetCurrentProcess().Id, Native.GetCurrentDesktopName(), openUi, config.VendorId.ToUpperInvariant(), config.ProductId.ToUpperInvariant()));
 
                 using (var stopEv = new EventWaitHandle(false, EventResetMode.ManualReset, StopEventName))
@@ -1080,7 +1080,7 @@ namespace AutoPad
                     finally
                     {
                         Native.timeEndPeriod(1);
-                        Logger.Log("INFO", "AutoPad Studio v5.0 exited cleanly.");
+                        Logger.Log("INFO", "AutoPad Studio v" + UpdateChecker.CurrentVersion + " exited cleanly.");
                     }
                 }
             }

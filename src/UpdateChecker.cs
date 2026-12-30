@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Net;
+using System.Security.Cryptography;
 using System.Threading;
 using System.Web.Script.Serialization;
 using System.Windows.Forms;
@@ -12,7 +13,7 @@ namespace AutoPad
 {
     internal static class UpdateChecker
     {
-        public const string CurrentVersion = "1.0.0";
+        public const string CurrentVersion = "1.0.2";
         private const string LatestApiUrl = "https://api.github.com/repos/alimul-avro/AutoPad/releases/latest";
 
         private static int _checking;
@@ -90,6 +91,7 @@ namespace AutoPad
                     string tag = Convert.ToString(root["tag_name"]) ?? "";
                     string htmlUrl = root.ContainsKey("html_url") ? Convert.ToString(root["html_url"]) : "https://github.com/alimul-avro/AutoPad/releases/latest";
                     string exeUrl = "";
+                    string exeDigest = "";
 
                     if (root.ContainsKey("assets") && root["assets"] is object[])
                     {
@@ -102,6 +104,7 @@ namespace AutoPad
                             if (name.Equals("AutoPad.exe", StringComparison.OrdinalIgnoreCase) && !string.IsNullOrEmpty(dl))
                             {
                                 exeUrl = dl;
+                                exeDigest = a.ContainsKey("digest") ? (Convert.ToString(a["digest"]) ?? "") : "";
                                 break;
                             }
                         }
@@ -132,7 +135,7 @@ namespace AutoPad
                                 MessageBoxIcon.Information);
                             if (ans == DialogResult.Yes)
                             {
-                                DownloadAndApplyAsync(exeUrl, htmlUrl);
+                                DownloadAndApplyAsync(exeUrl, exeDigest, htmlUrl);
                             }
                         }));
                     }
@@ -156,7 +159,23 @@ namespace AutoPad
             th.Start();
         }
 
-        private static void DownloadAndApplyAsync(string exeUrl, string fallbackUrl)
+        /// <summary>
+        /// True only when the file has the SHA-256 that GitHub reports for the asset.
+        /// A missing or unknown digest counts as a failure.
+        /// </summary>
+        private static bool MatchesDigest(string path, string digest)
+        {
+            const string prefix = "sha256:";
+            if (string.IsNullOrEmpty(digest) || !digest.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)) return false;
+            using (var sha = SHA256.Create())
+            using (var stream = File.OpenRead(path))
+            {
+                string actual = BitConverter.ToString(sha.ComputeHash(stream)).Replace("-", "");
+                return actual.Equals(digest.Substring(prefix.Length), StringComparison.OrdinalIgnoreCase);
+            }
+        }
+
+        private static void DownloadAndApplyAsync(string exeUrl, string exeDigest, string fallbackUrl)
         {
             if (string.IsNullOrEmpty(exeUrl))
             {
@@ -169,15 +188,23 @@ namespace AutoPad
                 try
                 {
                     ServicePointManager.SecurityProtocol = (SecurityProtocolType)3072 | SecurityProtocolType.Tls;
-                    string tempExe = Path.Combine(Path.GetTempPath(), "AutoPad_update.exe");
+                    // A new random folder, so another program cannot prepare the files.
+                    string tempDir = Path.Combine(Path.GetTempPath(), "AutoPad_update_" + Guid.NewGuid().ToString("N"));
+                    Directory.CreateDirectory(tempDir);
+                    string tempExe = Path.Combine(tempDir, "AutoPad_update.exe");
                     using (var wc = new WebClient())
                     {
                         wc.Headers.Add("User-Agent", "AutoPad-Updater/1.0");
                         wc.DownloadFile(exeUrl, tempExe);
                     }
+                    if (!MatchesDigest(tempExe, exeDigest))
+                    {
+                        Directory.Delete(tempDir, true);
+                        throw new InvalidDataException("The update failed its SHA-256 check.");
+                    }
 
                     string currentExe = Process.GetCurrentProcess().MainModule.FileName;
-                    string batPath = Path.Combine(Path.GetTempPath(), "autopad_self_update.bat");
+                    string batPath = Path.Combine(tempDir, "autopad_self_update.bat");
                     string batContent =
                         "@echo off\r\n" +
                         "ping 127.0.0.1 -n 3 > nul\r\n" +
