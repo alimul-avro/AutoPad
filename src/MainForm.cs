@@ -524,7 +524,7 @@ namespace AutoPad
             _hudPreviewCallback = hudPreviewCallback;
             _editCfg = _engine.GetConfigSnapshot();
 
-            Text = "AutoPad Studio v5.0";
+            Text = "AutoPad Studio v" + UpdateChecker.CurrentVersion;
             Size = new Size(1120, 725);
             MinimumSize = new Size(1000, 650);
             StartPosition = FormStartPosition.CenterScreen;
@@ -703,7 +703,7 @@ namespace AutoPad
             Controls.Add(sidebar);
 
             sidebar.Controls.Add(new Label { Text = "AutoPad Studio", Font = Theme.FontTitle, ForeColor = Theme.TextPrimary, Location = new Point(18, 16), AutoSize = true });
-            sidebar.Controls.Add(new Label { Text = "v5.0  |  Smart Controller Hub", Font = Theme.FontSmall, ForeColor = Theme.TextMuted, Location = new Point(19, 42), AutoSize = true });
+            sidebar.Controls.Add(new Label { Text = "v" + UpdateChecker.CurrentVersion + "  |  Smart Controller Hub", Font = Theme.FontSmall, ForeColor = Theme.TextMuted, Location = new Point(19, 42), AutoSize = true });
 
             string[] tabs = new string[]
             {
