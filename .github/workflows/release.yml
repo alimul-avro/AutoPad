@@ -1,0 +1,76 @@
+name: Release
+
+# Pull requests that change this file and manual runs only build and keep the
+# files as workflow artifacts. A v* tag also creates a DRAFT release. Nothing
+# reaches users until the draft is tested and published by hand.
+on:
+  push:
+    tags: ["v*"]
+  pull_request:
+    paths: [".github/workflows/release.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    name: Build for Windows
+    runs-on: windows-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read and check the version
+        id: version
+        run: |
+          $version = [regex]::Match((Get-Content src/UpdateChecker.cs -Raw), 'CurrentVersion = "([0-9.]+)"').Groups[1].Value
+          if (-not $version) { throw "No version found in UpdateChecker.cs" }
+          if ($env:GITHUB_REF -like "refs/tags/v*" -and $env:GITHUB_REF_NAME -ne "v$version") {
+            throw "Tag $env:GITHUB_REF_NAME does not match UpdateChecker.cs version $version"
+          }
+          "version=$version" >> $env:GITHUB_OUTPUT
+
+      - name: Build
+        shell: cmd
+        run: Build-AutoPad.bat < nul
+
+      - name: Package
+        run: |
+          New-Item -ItemType Directory dist | Out-Null
+          $files = "AutoPad.exe", "autopad.ico", "config.json", "README.md", "LICENSE", "Open-AutoPad-UI.bat", "Probe-Rumble.bat", "Start-AutoPad.bat", "Stop-AutoPad.bat", "Test-Rumble.bat"
+          $zip = "AutoPad-v${{ steps.version.outputs.version }}-win64-portable.zip"
+          Compress-Archive -Path $files -DestinationPath "dist/$zip"
+          Copy-Item AutoPad.exe dist/
+          Get-ChildItem dist/*.zip, dist/*.exe | ForEach-Object {
+            "$((Get-FileHash $_ -Algorithm SHA256).Hash.ToLower())  $($_.Name)"
+          } | Set-Content dist/SHA256SUMS.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: dist/
+          if-no-files-found: error
+
+  draft:
+    name: Create draft release
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: windows
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: windows
+          path: dist
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >
+          gh release create "$GITHUB_REF_NAME" dist/*
+          --repo "$GITHUB_REPOSITORY" --draft --verify-tag
+          --title "AutoPad $GITHUB_REF_NAME" --generate-notes
