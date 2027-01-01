@@ -15,7 +15,7 @@
   <img src="https://img.shields.io/badge/Controllers-Generic%20HID%20%7C%20DirectInput%20%7C%20Xbox%20360-10B981?style=flat-square" alt="Generic HID, DirectInput and Xbox 360 controllers">
   <img src="https://img.shields.io/badge/Runtime-.NET%20Framework%204.x-6366F1?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Framework 4.x runtime">
   <img src="https://img.shields.io/badge/Size-276%20KB%20standalone-0F172A?style=flat-square" alt="276 KB standalone executable">
-  <img src="https://img.shields.io/badge/Updates-Automatic%20(v1.0.1%2B)-10B981?style=flat-square" alt="Automatic updates since v1.0.1">
+  <img src="https://img.shields.io/badge/Updates-Signed%2C%20your%20choice-10B981?style=flat-square" alt="Signed updates that you control">
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <sub>v1.0.1 &nbsp;·&nbsp; Windows 10 / 11 x64 &nbsp;·&nbsp; 276 KB standalone exe &nbsp;·&nbsp; 144 KB zip &nbsp;·&nbsp; Automatic updates</sub>
+  <sub>v1.1.0 &nbsp;·&nbsp; Windows 10 / 11 x64 &nbsp;·&nbsp; 276 KB standalone exe &nbsp;·&nbsp; 144 KB zip &nbsp;·&nbsp; Offline unless you allow updates</sub>
 </p>
 
 ---
@@ -36,18 +36,18 @@
 </p>
 
 <p align="center">
-  <sub><strong>Home · Live View</strong> — screenshot of the running Windows app. The window title in this capture shows the in-app v5.0 dashboard label; the current release is v1.0.1.</sub>
+  <sub><strong>Home · Live View</strong> — screenshot of the running Windows app. The window title in this capture shows the in-app v5.0 dashboard label; the current release is v1.1.0.</sub>
 </p>
 
 ---
 
 ## Download & install
 
-Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/AutoPad/releases/latest)**. Every v1.0.1 release ships two files:
+Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/AutoPad/releases/latest)**. Every release ships these files and a signed `SHA256SUMS.txt`:
 
 | File | Size | Use |
 | --- | --- | --- |
-| `AutoPad-v1.0.1-win64-portable.zip` | 144 KB | Portable package with `AutoPad.exe`, `autopad.ico`, `config.json` and quick launcher `.bat` scripts |
+| `AutoPad-v1.1.0-win64-portable.zip` | 144 KB | Portable package with `AutoPad.exe`, `autopad.ico`, `config.json` and quick launcher `.bat` scripts |
 | `AutoPad.exe` | 276 KB | Standalone x64 executable |
 
 1. Download the **portable ZIP** and extract it to a folder, or download **`AutoPad.exe`** on its own.
@@ -57,11 +57,26 @@ Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/Aut
 
 **Requirements:** Windows 10 or Windows 11 (x64) with .NET Framework 4.x (included with Windows). No installer, Visual Studio or extra runtime is needed.
 
-### What's new in v1.0.1
+### What's new in v1.1.0
 
-- Automatic GitHub Releases self-updater (`UpdateChecker.cs`).
-- Update check from the system tray and an update button in the **Setup & System** tab.
-- Replaces v1.0.0; updating is recommended for every user.
+- **Internet Access** switch. AutoPad makes no connection until you allow it.
+- **Update Automatically** switch. AutoPad looks for a new version once a day and installs it when you exit AutoPad.
+- Updates are installed only when they are signed with the project's own key, and the update prompt shows what changed.
+
+---
+
+## Internet access and updates
+
+AutoPad is private by default. **It makes no connection until you allow it**, and you can turn that off again at any time in **Setup & System**:
+
+| Control | What it does |
+| --- | --- |
+| **Internet Access** | Off: AutoPad never goes online. On: it contacts only GitHub, for updates and for the ViGEmBus and HidHide installers you choose to download. No usage data is sent. |
+| **Update Automatically** | Looks for a new version once a day and installs it when AutoPad closes or starts again. |
+| **Check for Updates** | Looks now, downloads the new version and shows what changed before it installs. |
+
+- Every update must be signed with the project's own key. AutoPad refuses a file that is unsigned, changed or damaged, and keeps the old version when an install fails.
+- Coming from v1.0.1? Its updater can install this version. Updates after that are signed.
 
 ---
 
@@ -80,7 +95,7 @@ AutoPad Studio turns almost any generic DirectInput or HID gamepad into a native
 - **Vibration, haptics and audio bass rumble.** Left/right motor testing, button vibration and **Audio Bass Rumble** that converts game audio bass into haptic feedback — even on controllers without native XInput rumble support.
 - **Per-game profiles and co-op tools.** Automatic foreground game detection (`GameDetector`) switches profiles on the fly. Includes **Game Boost**, **Swap P1 ↔ P2**, **Desktop Mouse** mode and **Shortcuts / Macros**.
 - **HUD overlay and tray.** Optional live overlay and HUD popup, Win autostart, and minimize-to-tray background mode.
-- **Updates built in.** v1.0.1 checks GitHub Releases for new versions from the **Setup & System** tab and the tray.
+- **Updates on your terms.** Separate switches for internet access and automatic updates. Updates are signed.
 
 ---
 
