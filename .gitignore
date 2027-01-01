@@ -13,3 +13,6 @@ backups/
 *.user
 Thumbs.db
 .DS_Store
+
+# Made by tool/update-test.ps1
+update_test/

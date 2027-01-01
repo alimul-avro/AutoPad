@@ -106,6 +106,7 @@ namespace AutoPad
         private InputOverlayForm _inputOverlay;
         private AutoPad.MainForm _mainForm;
         private volatile bool _exiting;
+        private bool _asking;
 
         public AutoPadAppContext(string baseDir, AppConfig cfg, bool openUiImmediately, EventWaitHandle stopEvent, EventWaitHandle showUiEvent)
         {
@@ -155,7 +156,10 @@ namespace AutoPad
                 }
             }
 
-            UpdateChecker.CheckInBackground(_uiMarshaler, false);
+            UpdateChecker.Start(_uiMarshaler, delegate(string title, string text)
+            {
+                if (_trayIcon != null && _trayIcon.Visible) _trayIcon.ShowBalloonTip(5000, title, text, ToolTipIcon.Info);
+            }, ShutdownAndExit);
         }
 
         private void SetupTrayIcon(AppConfig cfg)
@@ -164,7 +168,7 @@ namespace AutoPad
             var miOpen = new ToolStripMenuItem("Open AutoPad Studio", null, delegate { ShowMainForm(); });
             miOpen.Font = new Font(menu.Font, FontStyle.Bold);
             menu.Items.Add(miOpen);
-            menu.Items.Add(new ToolStripMenuItem("Check for Updates...", null, delegate { UpdateChecker.CheckInBackground(_uiMarshaler, true); }));
+            menu.Items.Add(new ToolStripMenuItem("Check for Updates...", null, delegate { UpdateChecker.CheckByHand(); }));
             menu.Items.Add(new ToolStripSeparator());
 
             _miClick = new ToolStripMenuItem("Click & Action Rumble", null, delegate
@@ -332,6 +336,11 @@ namespace AutoPad
                     });
                 }
                 _mainForm.ShowAndFocus();
+                if (!UpdateChecker.Asked && !_asking)
+                {
+                    _asking = true;
+                    _uiMarshaler.BeginInvoke(new Action(delegate { UpdateChecker.AskOnce(_mainForm); }));
+                }
                 Logger.Log("INFO", string.Format("MainForm shown (Visible={0}, Handle=0x{1:X}).", _mainForm.Visible, _mainForm.IsHandleCreated ? _mainForm.Handle.ToInt64() : 0));
             }
             catch (Exception ex)
@@ -375,6 +384,7 @@ namespace AutoPad
         {
             if (_exiting) return;
             _exiting = true;
+            UpdateChecker.InstallAtExit();
 
             try { _fallbackScanTimer.Stop(); _fallbackScanTimer.Dispose(); } catch { }
             try { _overlayTimer.Stop(); _overlayTimer.Dispose(); } catch { }
@@ -1006,6 +1016,7 @@ namespace AutoPad
             string cfgPath = Path.Combine(baseDir, "config.json");
             string modeArg = args.Length > 0 ? args[0].Trim().ToLowerInvariant() : string.Empty;
 
+            if (UpdateChecker.Apply(args)) return 0;
             if (modeArg == "--stop")
             {
                 try { using (EventWaitHandle ev = EventWaitHandle.OpenExisting(StopEventName)) ev.Set(); } catch { }
@@ -1058,6 +1069,7 @@ namespace AutoPad
                 }
 
                 Logger.Init(logPath, true);
+                if (UpdateChecker.InstallAtStart(modeArg)) return 0;
                 AppConfig config = AppConfig.Load(cfgPath);
                 config.Save(cfgPath);
                 AutoPad.MainForm.SyncStartupPathIfEnabled();

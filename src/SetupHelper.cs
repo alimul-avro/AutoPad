@@ -104,6 +104,11 @@ namespace AutoPad
             Action<string> progress,
             Action<bool, string> done)
         {
+            if (!UpdateChecker.AllowOnline("AutoPad downloads the " + label + " from its official GitHub page."))
+            {
+                if (done != null) done(false, "Internet access is off, so nothing was downloaded.");
+                return;
+            }
             ThreadPool.QueueUserWorkItem(delegate
             {
                 string tempExe = Path.Combine(Path.GetTempPath(), fileName);

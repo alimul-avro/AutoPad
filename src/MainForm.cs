@@ -1836,13 +1836,6 @@ namespace AutoPad
                 wiz.Controls.Add(b);
             }
             _btnStartMapWizard = CreateActionButton("Start Button Wizard", 16, 114, 175, 32, Theme.AccentBlue);
-            Button btnCheckUpdates = CreateActionButton("Check for Updates", 664, 114, 166, 32, Theme.BgInput);
-            btnCheckUpdates.Click += delegate
-            {
-                _lblWizardStatus.Text = "Checking GitHub Releases for AutoPad updates...";
-                UpdateChecker.CheckInBackground(this, true, delegate(string statusMsg) { _lblWizardStatus.Text = statusMsg; });
-            };
-            wiz.Controls.Add(btnCheckUpdates);
             _btnStartMapWizard.Click += delegate
             {
                 if (_mapWizardRunning)
@@ -1955,7 +1948,51 @@ namespace AutoPad
             btnReload.Click += delegate { _engine.ReloadConfigFromDisk(); };
             sys.Controls.Add(btnOpenCfg); sys.Controls.Add(btnOpenLog); sys.Controls.Add(btnReload);
 
+            page.Controls.Add(BuildUpdateCard());
             return page;
+        }
+
+        private Panel BuildUpdateCard()
+        {
+            var card = CreateCard(0, 892, 846, 150, "Internet Access & Updates", "Off: AutoPad never goes online. On: it contacts only GitHub, for updates and for drivers you install here.");
+            card.Controls.Add(new Label { Text = "Internet Access", Location = new Point(16, 60), AutoSize = true });
+            var internet = new ToggleSwitch { Location = new Point(136, 58) };
+            card.Controls.Add(internet);
+            card.Controls.Add(new Label { Text = "Update Automatically", Location = new Point(210, 60), AutoSize = true });
+            var auto = new ToggleSwitch { Location = new Point(366, 58) };
+            card.Controls.Add(auto);
+            Button check = CreateActionButton("Check for Updates", 646, 52, 184, 34, Theme.AccentBlue);
+            check.Click += delegate { UpdateChecker.CheckByHand(); };
+            card.Controls.Add(check);
+            var status = new Label { Location = new Point(16, 104), Size = new Size(814, 22), ForeColor = Theme.TextMuted };
+            card.Controls.Add(status);
+
+            bool showing = false;
+            Action show = delegate
+            {
+                showing = true;
+                internet.Checked = UpdateChecker.Internet;
+                auto.Checked = UpdateChecker.Internet && UpdateChecker.Auto;
+                auto.Enabled = UpdateChecker.Internet;
+                showing = false;
+                UpdateStep step = UpdateChecker.Step;
+                check.Text = step == UpdateStep.Ready ? "Restart to Update" : "Check for Updates";
+                check.Enabled = step != UpdateStep.Checking && step != UpdateStep.Downloading;
+                string now = "Version " + UpdateChecker.CurrentVersion + ".  ";
+                if (step == UpdateStep.Ready) status.Text = now + "Version " + UpdateChecker.Version + " is ready" + (UpdateChecker.Auto ? " and installs when you exit AutoPad." : ".");
+                else if (step == UpdateStep.Checking) status.Text = now + "Looking for a new version...";
+                else if (step == UpdateStep.Downloading) status.Text = now + "Downloading version " + UpdateChecker.Version + "...";
+                else if (step == UpdateStep.Failed) status.Text = now + UpdateChecker.Problem;
+                else if (!UpdateChecker.Internet) status.Text = now + "AutoPad stays offline.";
+                else if (step == UpdateStep.Current) status.Text = now + "This is the newest version.";
+                else status.Text = now + (UpdateChecker.Auto ? "AutoPad asks GitHub for a new version once a day." : "AutoPad looks for a new version only when you ask.");
+            };
+            internet.CheckedChanged += delegate { if (!showing) UpdateChecker.Internet = internet.Checked; };
+            auto.CheckedChanged += delegate { if (!showing) UpdateChecker.Auto = auto.Checked; };
+            UpdateChecker.Changed += show;
+            card.Disposed += delegate { UpdateChecker.Changed -= show; };
+            show();
+            return card;
         }
 
         private void SafeSetLabel(Label lbl, string text)
