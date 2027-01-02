@@ -29,6 +29,36 @@
 
 ---
 
+<!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
+## What's new in v1.0.1
+
+- Automatic GitHub Releases self-updater (`UpdateChecker.cs`).
+- Update check from the system tray.
+- Update button in the **Setup & System** tab.
+- Replaces v1.0.0; updating is recommended for every user.
+
+[Full release notes](https://github.com/alimul-avro/AutoPad/releases/tag/v1.0.1)
+
+## Guided tour
+
+Make any gamepad act like an Xbox 360 controller. **[Take the interactive tour](https://alimul-avro.github.io/projects/autopad/)**
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://alimul-avro.github.io/projects/autopad/"><img src="https://alimul-avro.github.io/home/img/tour/autopad-1-s.webp" width="100%" alt="AutoPad: The live view" /></a>
+<p><strong>The live view.</strong> Everything about your controller on one screen.<br />
+<strong>Is it ready?.</strong> Four tiles show the controller, the virtual pad, the profile and the drivers.<br />
+<strong>Press a button, see it light up.</strong> Test every button, stick and motor before you open a game.<br />
+<strong>Measure the delay.</strong> Input speed, average delay and jitter, measured live.<br />
+<strong>One-click fixes.</strong> Test rumble, recalibrate drifting sticks or swap two players.<br />
+<strong>Go deeper.</strong> Remapping, stick curves, macros and a profile for each game.</p>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+<!-- tour:end -->
+
 ## Screenshot
 
 <p align="center">
