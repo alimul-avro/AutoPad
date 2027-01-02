@@ -1,0 +1,15 @@
+{
+  "description": "Makes any gamepad act like an Xbox 360 controller, with remapping, stick tuning, vibration and game profiles.",
+  "tagline": "Make any gamepad act like an Xbox 360 controller.",
+  "tags": [
+    "C#",
+    "ViGEm",
+    "WinForms"
+  ],
+  "logo": "docs/images/autopad-logo.png",
+  "colors": [
+    "#3673dd",
+    "#151c2c"
+  ],
+  "pc": ".github/website/pc.webp"
+}
