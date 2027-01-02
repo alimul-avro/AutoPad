@@ -30,14 +30,14 @@
 ---
 
 <!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
-## What's new in v1.0.1
+## What's new in v1.1.0
 
-- Automatic GitHub Releases self-updater (`UpdateChecker.cs`).
-- Update check from the system tray.
-- Update button in the **Setup & System** tab.
-- Replaces v1.0.0; updating is recommended for every user.
+- **Internet Access switch.** AutoPad makes no connection until you allow it, and you can turn it off again in **Setup & System**. It contacts only GitHub, for updates and for the drivers you choose to download.
+- **Update Automatically.** If you allow it, AutoPad looks for a new version once a day and installs it when you exit AutoPad.
+- **Signed updates.** AutoPad installs an update only when it is signed with the project's own key, and keeps the old version if anything goes wrong.
+- The update prompt shows what changed.
 
-[Full release notes](https://github.com/alimul-avro/AutoPad/releases/tag/v1.0.1)
+[Full release notes](https://github.com/alimul-avro/AutoPad/releases/tag/v1.1.0)
 
 ## Guided tour
 
