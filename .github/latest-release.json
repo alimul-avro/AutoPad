@@ -1,0 +1,27 @@
+{
+ "tag": "v1.1.0",
+ "day": "2027-01-02T10:24:47Z",
+ "notes": [
+  "Internet Access switch. AutoPad makes no connection until you allow it, and you can turn it off again in Setup & System. It contacts only GitHub, for updates and for the drivers you choose to download.",
+  "Update Automatically. If you allow it, AutoPad looks for a new version once a day and installs it when you exit AutoPad.",
+  "Signed updates. AutoPad installs an update only when it is signed with the project's own key, and keeps the old version if anything goes wrong.",
+  "The update prompt shows what changed."
+ ],
+ "files": [
+  {
+   "name": "AutoPad-v1.1.0-win64-portable.zip",
+   "url": "https://github.com/alimul-avro/AutoPad/releases/download/v1.1.0/AutoPad-v1.1.0-win64-portable.zip",
+   "size": 156357
+  },
+  {
+   "name": "AutoPad.exe",
+   "url": "https://github.com/alimul-avro/AutoPad/releases/download/v1.1.0/AutoPad.exe",
+   "size": 293376
+  },
+  {
+   "name": "SHA256SUMS.txt",
+   "url": "https://github.com/alimul-avro/AutoPad/releases/download/v1.1.0/SHA256SUMS.txt",
+   "size": 277
+  }
+ ]
+}
