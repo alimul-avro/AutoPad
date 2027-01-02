@@ -29,6 +29,25 @@
 
 ---
 
+<!-- intro:start -->
+## Meet AutoPad Studio
+
+AutoPad makes cheap, old and unbranded gamepads work in modern PC games. It reads almost any pad and shows it to games as a standard Xbox 360 controller.
+
+<table>
+<tr>
+<td width="33%" valign="top"><strong>Works with almost any pad</strong><br />Generic HID and DirectInput controllers, with guided driver setup.</td>
+<td width="33%" valign="top"><strong>No double input</strong><br />The original pad is hidden, so games see only one controller.</td>
+<td width="33%" valign="top"><strong>Sticks the way you like</strong><br />Deadzones, curves and sensitivity for each stick, and one-click recalibration.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><strong>Feel the bass</strong><br />Turns the bass of a game into rumble, and tests both motors.</td>
+<td width="33%" valign="top"><strong>A profile for each game</strong><br />Switches by itself when a game opens, with remapping, macros and shortcuts.</td>
+<td width="33%" valign="top"><strong>Updates on your terms</strong><br />Signed updates that install by themselves, if you want that. Every release says what changed.</td>
+</tr>
+</table>
+<!-- intro:end -->
+
 <!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
 ## What's new in v1.1.0
 
