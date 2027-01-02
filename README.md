@@ -24,10 +24,29 @@
 </p>
 
 <p align="center">
-  <sub>v1.1.0 &nbsp;·&nbsp; Windows 10 / 11 x64 &nbsp;·&nbsp; 276 KB standalone exe &nbsp;·&nbsp; 144 KB zip &nbsp;·&nbsp; Offline unless you allow updates</sub>
+  <sub>v1.1.1 &nbsp;·&nbsp; Windows 10 / 11 x64 &nbsp;·&nbsp; 276 KB standalone exe &nbsp;·&nbsp; 144 KB zip &nbsp;·&nbsp; Offline unless you allow updates</sub>
 </p>
 
 ---
+
+<!-- intro:start -->
+## Meet AutoPad Studio
+
+AutoPad makes cheap, old and unbranded gamepads work in modern PC games. It reads almost any pad and shows it to games as a standard Xbox 360 controller.
+
+<table>
+<tr>
+<td width="33%" valign="top"><strong>Works with almost any pad</strong><br />Generic HID and DirectInput controllers, with guided driver setup.</td>
+<td width="33%" valign="top"><strong>No double input</strong><br />The original pad is hidden, so games see only one controller.</td>
+<td width="33%" valign="top"><strong>Sticks the way you like</strong><br />Deadzones, curves and sensitivity for each stick, and one-click recalibration.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><strong>Feel the bass</strong><br />Turns the bass of a game into rumble, and tests both motors.</td>
+<td width="33%" valign="top"><strong>A profile for each game</strong><br />Switches by itself when a game opens, with remapping, macros and shortcuts.</td>
+<td width="33%" valign="top"><strong>Updates on your terms</strong><br />Signed updates that install by themselves, if you want that. Every release says what changed.</td>
+</tr>
+</table>
+<!-- intro:end -->
 
 <!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
 ## What's new in v1.1.0
@@ -66,7 +85,7 @@ Make any gamepad act like an Xbox 360 controller. **[Take the interactive tour](
 </p>
 
 <p align="center">
-  <sub><strong>Home · Live View</strong> — screenshot of the running Windows app. The window title in this capture shows the in-app v5.0 dashboard label; the current release is v1.1.0.</sub>
+  <sub><strong>Home · Live View</strong> — screenshot of the running Windows app. The window title in this capture shows the in-app v5.0 dashboard label.</sub>
 </p>
 
 ---
@@ -77,7 +96,7 @@ Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/Aut
 
 | File | Size | Use |
 | --- | --- | --- |
-| `AutoPad-v1.1.0-win64-portable.zip` | 144 KB | Portable package with `AutoPad.exe`, `autopad.ico`, `config.json` and quick launcher `.bat` scripts |
+| `AutoPad-v1.1.1-win64-portable.zip` | 144 KB | Portable package with `AutoPad.exe`, `autopad.ico` and quick launcher `.bat` scripts |
 | `AutoPad.exe` | 276 KB | Standalone x64 executable |
 
 1. Download the **portable ZIP** and extract it to a folder, or download **`AutoPad.exe`** on its own.
@@ -87,11 +106,7 @@ Get the newest build from **[GitHub Releases](https://github.com/alimul-avro/Aut
 
 **Requirements:** Windows 10 or Windows 11 (x64) with .NET Framework 4.x (included with Windows). No installer, Visual Studio or extra runtime is needed.
 
-### What's new in v1.1.0
-
-- **Internet Access** switch. AutoPad makes no connection until you allow it.
-- **Update Automatically** switch. AutoPad looks for a new version once a day and installs it when you exit AutoPad.
-- Updates are installed only when they are signed with the project's own key, and the update prompt shows what changed.
+AutoPad makes its own settings file, `config.json`, next to `AutoPad.exe`. It stays on your PC.
 
 ---
 
@@ -152,4 +167,4 @@ Source files live in [`src/`](src/); `Build-AutoPad.bat` compiles them into `Aut
 
 ## License
 
-AutoPad has no open-source license yet. Please open an issue before reusing the code.
+AutoPad is open source under the [MIT License](LICENSE).

@@ -3,7 +3,8 @@ AutoPad.exe
 *.pdb
 *.obj
 
-# Runtime logs & backups
+# Settings, logs and backups that AutoPad makes on each PC
+config.json
 *.log
 backups/
 

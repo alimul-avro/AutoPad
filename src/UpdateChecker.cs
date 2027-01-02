@@ -23,7 +23,7 @@ namespace AutoPad
     /// </summary>
     internal static class UpdateChecker
     {
-        public const string CurrentVersion = "1.1.0";
+        public const string CurrentVersion = "1.1.1";
         public const string ReleasesPage = "https://github.com/alimul-avro/AutoPad/releases/latest";
 
         // tool/update-test.ps1 replaces these three in its test builds.
