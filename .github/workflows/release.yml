@@ -41,7 +41,7 @@ jobs:
       - name: Package
         run: |
           New-Item -ItemType Directory dist | Out-Null
-          $files = "AutoPad.exe", "autopad.ico", "config.json", "README.md", "LICENSE", "Open-AutoPad-UI.bat", "Probe-Rumble.bat", "Start-AutoPad.bat", "Stop-AutoPad.bat", "Test-Rumble.bat"
+          $files = "AutoPad.exe", "autopad.ico", "README.md", "LICENSE", "Open-AutoPad-UI.bat", "Probe-Rumble.bat", "Start-AutoPad.bat", "Stop-AutoPad.bat", "Test-Rumble.bat"
           $zip = "AutoPad-v${{ steps.version.outputs.version }}-win64-portable.zip"
           Compress-Archive -Path $files -DestinationPath "dist/$zip"
           Copy-Item AutoPad.exe dist/
